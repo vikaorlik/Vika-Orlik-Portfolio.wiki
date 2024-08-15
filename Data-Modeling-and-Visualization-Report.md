@@ -1,0 +1,1 @@
+![](Vika.Orlik.-.Kenvue.Technical.Assessment.Report.PDF.pdf)
